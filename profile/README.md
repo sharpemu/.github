@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  An experimental PlayStation 5 emulator for Windows, Linux and macOS.  
+  A PlayStation 5 emulator for Windows and Linux.  
 </p>
 
 ---
